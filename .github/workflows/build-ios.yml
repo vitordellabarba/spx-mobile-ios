@@ -1,0 +1,63 @@
+name: Build iOS IPA (Unsigned)
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Build unsigned .app
+        run: |
+          xcodebuild \
+            -project SPXGestorApp.xcodeproj \
+            -target SPXGestorApp \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      - name: Package SPXMobile.ipa
+        run: |
+          APP_PATH="$(find build -name 'SPXGestorApp.app' -type d | head -n 1)"
+          if [ -z "$APP_PATH" ]; then
+            echo "SPXGestorApp.app not found!"
+            find build -maxdepth 4
+            exit 1
+          fi
+          mkdir -p Payload
+          cp -R "$APP_PATH" Payload/
+          zip -qry SPXMobile.ipa Payload
+          rm -rf Payload
+          ls -lh SPXMobile.ipa
+
+      - name: Upload Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: SPXMobile-ipa
+          path: SPXMobile.ipa
+          if-no-files-found: error
+
+      - name: Publish Release (latest)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: SPX Mobile (Latest IPA)
+          body: "Build automatico do SPX Mobile iOS (unsigned) para instalar via AltStore ou SideStore."
+          files: SPXMobile.ipa
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

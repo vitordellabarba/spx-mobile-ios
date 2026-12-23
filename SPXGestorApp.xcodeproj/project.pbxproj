@@ -1,0 +1,250 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000012345678900000001 /* SPXGestorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000012345678900000001 /* SPXGestorApp.swift */; };
+		A10000022345678900000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000022345678900000002 /* ContentView.swift */; };
+		A10000032345678900000003 /* spx_mobile_suite_v6.js in Resources */ = {isa = PBXBuildFile; fileRef = A20000032345678900000003 /* spx_mobile_suite_v6.js */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A20000002345678900000000 /* SPXGestorApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SPXGestorApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000012345678900000001 /* SPXGestorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SPXGestorApp.swift; sourceTree = "<group>"; };
+		A20000022345678900000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A20000032345678900000003 /* spx_mobile_suite_v6.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = spx_mobile_suite_v6.js; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000012345678900000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40000012345678900000001 = {
+			isa = PBXGroup;
+			children = (
+				A20000012345678900000001 /* SPXGestorApp.swift */,
+				A20000022345678900000002 /* ContentView.swift */,
+				A20000032345678900000003 /* spx_mobile_suite_v6.js */,
+				A40000022345678900000002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000022345678900000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000002345678900000000 /* SPXGestorApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000012345678900000001 /* SPXGestorApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A80000022345678900000002 /* Build configuration list for PBXNativeTarget "SPXGestorApp" */;
+			buildPhases = (
+				A60000012345678900000001 /* Sources */,
+				A30000012345678900000001 /* Frameworks */,
+				A60000022345678900000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SPXGestorApp;
+			productName = SPXGestorApp;
+			productReference = A20000002345678900000000 /* SPXGestorApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A70000012345678900000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A50000012345678900000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A80000012345678900000001 /* Build configuration list for PBXProject "SPXGestorApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = pt;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				pt,
+				Base,
+			);
+			mainGroup = A40000012345678900000001;
+			productRefGroup = A40000022345678900000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000012345678900000001 /* SPXGestorApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A60000022345678900000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000032345678900000003 /* spx_mobile_suite_v6.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A60000012345678900000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000012345678900000001 /* SPXGestorApp.swift in Sources */,
+				A10000022345678900000002 /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A90000012345678900000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A90000022345678900000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A90000032345678900000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "SPX Gestor";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Usado para escanear QR Codes e codigos de barras dos pacotes SPX.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Usado para selecionar fotos de QR Code para leitura.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 6.16;
+				PRODUCT_BUNDLE_IDENTIFIER = com.spxgestor.mobileapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A90000042345678900000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "SPX Gestor";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Usado para escanear QR Codes e codigos de barras dos pacotes SPX.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Usado para selecionar fotos de QR Code para leitura.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 6.16;
+				PRODUCT_BUNDLE_IDENTIFIER = com.spxgestor.mobileapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A80000012345678900000001 /* Build configuration list for PBXProject "SPXGestorApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A90000012345678900000001 /* Debug */,
+				A90000022345678900000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A80000022345678900000002 /* Build configuration list for PBXNativeTarget "SPXGestorApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A90000032345678900000003 /* Debug */,
+				A90000042345678900000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A70000012345678900000001 /* Project object */;
+}

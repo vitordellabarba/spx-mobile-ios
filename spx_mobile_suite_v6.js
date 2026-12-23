@@ -646,6 +646,7 @@
         if (matched && matched.station_code) S.stationCode = matched.station_code;
       }
       if (basic) {
+        if (basic.email) S.userEmail = String(basic.email).trim();
         var nm = String(basic.user_name || '').trim();
         if (!nm && basic.email) {
           var prefix = String(basic.email).split('@')[0] || '';
@@ -2838,7 +2839,7 @@
           var kids = rawKids.slice();
           if (S.brRev) kids.reverse();
           var disp = n;
-          if (isCurrent && rawKids.length) {
+          if (isCurrent && rawKids.length && Number(n.status) === 1006) {
             var best = null;
             for (var ki = 0; ki < rawKids.length; ki++) {
               var kc = rawKids[ki];

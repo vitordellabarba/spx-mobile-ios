@@ -6,8 +6,11 @@ struct ContentView: View {
 
     var body: some View {
         ZStack(alignment: .top) {
+            Color(red: 224.0 / 255.0, green: 62.0 / 255.0, blue: 35.0 / 255.0)
+                .ignoresSafeArea(edges: .top)
+
             SPXWebView(store: store)
-                .background(Color(red: 0.92, green: 0.94, blue: 0.96))
+                .background(Color(red: 0.96, green: 0.96, blue: 0.97))
 
             if let toast = store.toastMessage {
                 Text(toast)
@@ -21,6 +24,7 @@ struct ContentView: View {
                     .transition(.opacity)
             }
         }
+        .preferredColorScheme(.dark)
     }
 }
 

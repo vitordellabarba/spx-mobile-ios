@@ -8,10 +8,15 @@ struct ContentView: View {
         let spxRed = Color(red: 224.0 / 255.0, green: 62.0 / 255.0, blue: 35.0 / 255.0)
         GeometryReader { geo in
             ZStack(alignment: .top) {
-                spxRed.ignoresSafeArea(edges: .top)
+                Color.white.ignoresSafeArea(edges: .bottom)
+
+                spxRed
+                    .frame(height: max(geo.safeAreaInsets.top, 1))
+                    .frame(maxWidth: .infinity)
+                    .ignoresSafeArea(edges: .top)
 
                 SPXWebView(store: store)
-                    .background(spxRed)
+                    .background(Color.white)
 
                 spxRed
                     .frame(height: geo.safeAreaInsets.top)
@@ -170,10 +175,9 @@ struct SPXWebView: UIViewRepresentable {
         webView.navigationDelegate = context.coordinator
         webView.uiDelegate = context.coordinator
         webView.allowsBackForwardNavigationGestures = true
-        let spxRed = UIColor(red: 224.0 / 255.0, green: 62.0 / 255.0, blue: 35.0 / 255.0, alpha: 1.0)
         webView.isOpaque = false
-        webView.backgroundColor = spxRed
-        webView.scrollView.backgroundColor = spxRed
+        webView.backgroundColor = .white
+        webView.scrollView.backgroundColor = .white
         webView.scrollView.contentInsetAdjustmentBehavior = .automatic
         // User-Agent Safari iOS padrao para permitir login SSO / Google sem bloqueio
         webView.customUserAgent = "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1"

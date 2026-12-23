@@ -1101,9 +1101,15 @@
     } catch (_) { return null; }
   }
 
+  function isNativeIosApp() {
+    try {
+      return !!(window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.spxHaptic);
+    } catch (_) { return false; }
+  }
+
   function triggerNativeHaptic(kind) {
     try {
-      if (window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.spxHaptic) {
+      if (isNativeIosApp()) {
         window.webkit.messageHandlers.spxHaptic.postMessage(String(kind || 'delivery'));
         return true;
       }
@@ -1750,7 +1756,7 @@
       + '<div class="xhome-hi">' + esc(S.userName || 'Operador SPX') + '</div>'
       + '<div class="xhome-sub">SPX Mobile &bull; v6.24</div>'
       + '</div>'
-      + '<button class="xb" id="sxcl" aria-label="Fechar" style="background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);color:#FFFFFF;border-radius:6px;min-height:34px;padding:6px 9px;">' + svgCls + '</button>'
+      + (isNativeIosApp() ? '' : '<button class="xb" id="sxcl" aria-label="Fechar" style="background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);color:#FFFFFF;border-radius:6px;min-height:34px;padding:6px 9px;">' + svgCls + '</button>')
       + '</div>'
       + '<div class="xhome-st">' + esc(stLabel) + '</div>'
       + '</div>';
@@ -3814,7 +3820,7 @@
       bd.className = 'xbd';
       hd.innerHTML = '<div class="xhl"><button class="xb" id="sxbk" aria-label="Voltar" style="padding:6px 8px;">' + svgBack + '</button>'
         + '<div style="min-width:0;"><div class="xt">' + esc(ttl) + '</div><div class="xs">' + subHtml + '</div></div></div>'
-        + '<div class="xa"><button class="xb" id="sxhomebtn" aria-label="Início">' + svgHome + '</button><button class="xb" id="sxrf" aria-label="Atualizar">' + svgRef + '</button><button class="xb" id="sxcl" aria-label="Fechar">' + svgCls + '</button></div>';
+        + '<div class="xa"><button class="xb" id="sxhomebtn" aria-label="Início">' + svgHome + '</button><button class="xb" id="sxrf" aria-label="Atualizar">' + svgRef + '</button>' + (isNativeIosApp() ? '' : '<button class="xb" id="sxcl" aria-label="Fechar">' + svgCls + '</button>') + '</div>';
     }
 
     var prevScroll = bd.scrollTop;

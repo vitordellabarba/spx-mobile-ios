@@ -1,0 +1,39 @@
+{
+  "name": "SPX Mobile",
+  "subtitle": "Fonte oficial do SPX Mobile (LM Hub)",
+  "description": "App nativo SPX Mobile para iOS com Haptics, camera rapida e atualizacao automatica via Cloud Run.",
+  "identifier": "com.spxgestor.source",
+  "sourceURL": "https://raw.githubusercontent.com/vitordellabarba/spx-mobile-ios/main/apps.json",
+  "iconURL": "https://raw.githubusercontent.com/vitordellabarba/spx-mobile-ios/main/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+  "tintColor": "#E03E23",
+  "apps": [
+    {
+      "name": "SPX Mobile",
+      "bundleIdentifier": "com.spxgestor.mobileapp",
+      "developerName": "Vitor Della Barba",
+      "subtitle": "Audit, Pesquisa BR, EHA e Parcel Sweeper",
+      "localizedDescription": "App iOS nativo para operacao SPX com vibracao tatil (Haptics) por categoria no Parcel Sweeper e atualizacao automatica de telas via Cloud Run.",
+      "iconURL": "https://raw.githubusercontent.com/vitordellabarba/spx-mobile-ios/main/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#E03E23",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "6.24",
+          "buildVersion": "2",
+          "date": "2026-12-23",
+          "localizedDescription": "Barra de status vermelha (#E03E23), logo oficial, Haptics nativo e remocao do botao fechar (X) no app iOS.",
+          "downloadURL": "https://github.com/vitordellabarba/spx-mobile-ios/releases/latest/download/SPXMobile.ipa",
+          "size": 150000
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Usado para escanear QR Codes e codigos de barras dos pacotes SPX.",
+          "NSPhotoLibraryUsageDescription": "Usado para selecionar fotos de QR Code para leitura."
+        }
+      }
+    }
+  ],
+  "news": []
+}

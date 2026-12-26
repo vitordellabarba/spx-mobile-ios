@@ -231,35 +231,57 @@ struct SPXWebView: UIViewRepresentable {
 
         private static func triggerHaptic(_ kind: String) {
             let notif = UINotificationFeedbackGenerator()
+            notif.prepare()
             switch kind {
             case "super_expedite":
                 pulse(.heavy, intensity: 1.0, delay: 0.0)
-                pulse(.heavy, intensity: 1.0, delay: 0.09)
-                pulse(.heavy, intensity: 1.0, delay: 0.18)
+                pulse(.heavy, intensity: 1.0, delay: 0.08)
+                pulse(.heavy, intensity: 1.0, delay: 0.16)
+                pulse(.rigid, intensity: 1.0, delay: 0.25)
             case "expedite":
-                pulse(.medium, intensity: 1.0, delay: 0.0)
-                pulse(.heavy, intensity: 1.0, delay: 0.11)
+                pulse(.heavy, intensity: 1.0, delay: 0.0)
+                pulse(.heavy, intensity: 1.0, delay: 0.10)
+                pulse(.rigid, intensity: 1.0, delay: 0.20)
             case "return":
-                pulse(.heavy, intensity: 0.9, delay: 0.0)
-                pulse(.medium, intensity: 0.85, delay: 0.13)
+                pulse(.heavy, intensity: 1.0, delay: 0.0)
+                pulse(.heavy, intensity: 1.0, delay: 0.12)
             case "exception":
                 notif.notificationOccurred(.warning)
-                pulse(.rigid, intensity: 1.0, delay: 0.16)
+                pulse(.heavy, intensity: 1.0, delay: 0.12)
+                pulse(.rigid, intensity: 1.0, delay: 0.24)
             case "missort":
                 pulse(.rigid, intensity: 1.0, delay: 0.0)
-                pulse(.soft, intensity: 0.9, delay: 0.09)
-                pulse(.rigid, intensity: 1.0, delay: 0.19)
+                pulse(.heavy, intensity: 1.0, delay: 0.09)
+                pulse(.rigid, intensity: 1.0, delay: 0.18)
+                pulse(.heavy, intensity: 1.0, delay: 0.27)
             case "liquidate":
                 pulse(.heavy, intensity: 1.0, delay: 0.0)
+                pulse(.heavy, intensity: 1.0, delay: 0.10)
+                pulse(.rigid, intensity: 1.0, delay: 0.20)
+                pulse(.heavy, intensity: 1.0, delay: 0.30)
+            case "lookup":
+                pulse(.heavy, intensity: 1.0, delay: 0.0)
+                pulse(.rigid, intensity: 1.0, delay: 0.08)
+            case "eah_inbound":
+                pulse(.rigid, intensity: 1.0, delay: 0.0)
                 pulse(.heavy, intensity: 1.0, delay: 0.11)
-                pulse(.rigid, intensity: 1.0, delay: 0.24)
+            case "eah_resolve":
+                notif.notificationOccurred(.success)
+                pulse(.heavy, intensity: 1.0, delay: 0.10)
+                pulse(.heavy, intensity: 1.0, delay: 0.21)
+            case "eah_cancel":
+                notif.notificationOccurred(.error)
+                pulse(.heavy, intensity: 1.0, delay: 0.12)
+                pulse(.rigid, intensity: 1.0, delay: 0.23)
             case "error":
                 notif.notificationOccurred(.error)
-                pulse(.heavy, intensity: 1.0, delay: 0.18)
+                pulse(.heavy, intensity: 1.0, delay: 0.12)
+                pulse(.heavy, intensity: 1.0, delay: 0.24)
             case "light":
-                pulse(.light, intensity: 0.8, delay: 0.0)
+                pulse(.medium, intensity: 1.0, delay: 0.0)
             default:
                 notif.notificationOccurred(.success)
+                pulse(.heavy, intensity: 1.0, delay: 0.09)
             }
         }
 

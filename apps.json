@@ -19,7 +19,7 @@
       "versions": [
         {
           "version": "6.24",
-          "buildVersion": "2",
+          "buildVersion": "3",
           "date": "2026-12-23",
           "localizedDescription": "Barra de notificacao vermelha (#E03E23) no topo e barra inferior branca.",
           "downloadURL": "https://github.com/vitordellabarba/spx-mobile-ios/releases/latest/download/SPXMobile.ipa",
